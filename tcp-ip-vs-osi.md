@@ -44,3 +44,18 @@ This layer encrypts data and establishes data translation, transmission & compre
 ### 7. Application layer:  
 
 Application layer implements the network and gives something that the end-user can use. It implements all the previous layers to make it something actionable, enabling file sharing and database & resource access using protocols like HTTPS for web, FTP for simple file transfer. 
+
+#### Example -- WIFI: 
+
+- **Physical Layer** - Wi-Fi Towers, Router & Modem for wireless connection
+- Data link layer – Transmission of data within Wi-fi towers & between router and devices 
+
+- **Network Layer** – Establishment of a local network using LAN via router 
+
+- **Session Layer** – It establishes and managing internet sessions between users and sessions of users using a particular service (using a website). 
+
+- **Transport Layer** – Managing the effective transmission of data from Wi-Fi towers to modem to router to the connected divides. 
+
+- **Presentation Layer** - Converts the data into something that the application can understand. 
+
+- **Application Layer** – Provides network services via HTTPS for web and FTP for file sharing and among many others (as HTTPS is the most popular). 
