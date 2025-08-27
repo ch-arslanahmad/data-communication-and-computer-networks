@@ -24,3 +24,14 @@ There is also **Dynamic NAT** which simply gives a public IP to every private IP
 
 >[!NOTE]
 > In normal NAT, there can only be conversion from private to public or vice versa, hence why plain version is very limited, hence why multiple private IPs are used.
+
+However there is also a limitation in Dynamic PAT.
+Suppose, we have:  
+|Users| Available IP |
+| -- | -- |
+| 192.168.1.11 | 220.192.1.2 |
+| 192.168.1.12 | 220.192.1.5 |
+| 192.168.1.13 | -- (Empty) |
+	
+In this,list as you can see the last User IP would not get a public IP only due to limited pool of public IPs. 
+This is prevalent in homes, where your router gives one public IP to the network, and assigns private IP to anyone in the house who is connected, this is PAT, a common type of NAT. 
