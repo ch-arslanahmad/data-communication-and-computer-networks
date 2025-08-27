@@ -2,3 +2,25 @@
 
 ## NAT
 Network Address Translation is a networking process which in essence allows translation from private to public and public to private IP.
+
+IPv4 has **32-bit address**, each of which is divided into 4 octets (4*8), which means 4294967296 or 4.2 billion unique addresses, which cannot handle the rapidly increasing IPv4 usage, utimately fueling **IPv4 exhaustion problem**.
+
+- It is primarily used with IPv4 and originally designed and made to solve the _IPv4 fundamental problem_.
+
+![NAT Image](img/NAT_Concept.png)
+
+
+Here’s how it works: 
+
+
+```
+192.168.1.1 <-> 220.192.1.5
+``` 
+
+Now for understanding, for a private IP of network to communicate with other public IP, router is assigned a public IP, which converts the private IP into the public to communicate with the destination and any data toward the host is converted from public to private IP. 
+
+There is also **Dynamic NAT** which simply gives a public IP to every private IP to a pool of public IPs available, still 1 to one, however mapping is temporary. 
+
+
+>[!NOTE]
+> In normal NAT, there can only be conversion from private to public or vice versa, hence why plain version is very limited, hence why multiple private IPs are used.
