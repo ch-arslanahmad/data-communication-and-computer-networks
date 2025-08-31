@@ -35,3 +35,36 @@ Suppose, we have:
 	
 In this,list as you can see the last User IP would not get a public IP only due to limited pool of public IPs. 
 This is prevalent in homes, where your router gives one public IP to the network, and assigns private IP to anyone in the house who is connected, this is PAT, a common type of NAT. 
+
+### PAT
+
+
+Port Address Translation (PAT) is the most common form/type of NAT. It allows assigning of a public IP to a router & router provides private IPs and assigns it as a port in the public IP. 
+
+So, if basically, if this is router IP: 
+
+    200.192.1.5 
+
+& these are the following IP in a network: 
+
+|IP|Port|
+|--|--|
+192.168.1.11 | 123 |
+192.168.1.12 | 453 |
+
+It will be to the router as  
+```
+192.168.1.11 <-> 200.192.1.5:0123 
+
+192.168.1.12 <-> 200.192.1.5:0453 
+```
+
+
+So, a user session can be mapped via ports, so if that user asks for some data, it is received to the one requesting it only. 
+
+
+![PAT Concept](img/PAT_Concept.png)
+
+As you can see in the image, that, 2 devices can have the same port number, as their own IP is unique, so it does not cause problems. 
+
+
