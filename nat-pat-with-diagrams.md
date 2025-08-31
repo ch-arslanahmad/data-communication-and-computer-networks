@@ -68,3 +68,23 @@ So, a user session can be mapped via ports, so if that user asks for some data, 
 As you can see in the image, that, 2 devices can have the same port number, as their own IP is unique, so it does not cause problems. 
 
 
+#### Test NAT behavior using public/private IP checker 
+This is the private IP of the Wi-Fi: 
+
+(To see private IP: Navigate to Wi-Fi settings.) 
+
+
+![Setting Preview](img/Wifi-Settings.png)
+
+
+Now to see public IP, you simply need to see online `findmyIP` websites. 
+
+Either that or run the following command: 
+
+``` 
+
+curl ifconfig.me 
+
+``` 
+
+![Curl command output](img/curl_command.png)
