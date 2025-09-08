@@ -33,4 +33,4 @@ IPsec is an advanced tunneling protocol as it allows encryption of not only the 
 
 #### SSL/TLS tunneling
 
-It is a modern top-notch protocol that does this and this.
+SSL (Secure Sockets Layer)/TLS (Transport Layer Security) are both essentially same protocols in which TLS is the more modern but the wording is used synonymously for a protocol that makes a secure connection between server and client. They are popular in web but can be used in VPNs. By using those on tunnels to encrypt data to provide a secure connection and it is also the modern protocol for VPNs and websites.
