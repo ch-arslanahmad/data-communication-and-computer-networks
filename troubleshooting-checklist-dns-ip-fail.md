@@ -3,7 +3,7 @@
 DNS fail is an error in which a DNS server is unable to translate a URL into an IP: 
 
 It is mostly due to the following reasons: 
-- Poor Internet Connection 
+- #### Poor Internet Connection 
 The failure may be due to poor internet connection given, to double check you can try opening any site or in the terminal, 
 ```
 ping 8.8.8.8
@@ -29,3 +29,24 @@ Check settings to see if DNS port 53 is not blocked.
 Type the following in the terminal to get the setting:
 `wf.msc`
 Navigate to Inboud/Outbound rules to see if DNS port is blocked or no.
+
+### IP Conflict
+IP conflict happens when two IPs are assigned same IP and conflict is made when either of the request/recieve data.
+
+As we know IP can be:
+- Static
+- Dynamic
+
+In case of Dynamic, you can simply either do:
+- #### Reboot Router
+Sometimes simply rebooting router, solves the problem.
+- #### Release, Renew IP
+You can do that by the following command:
+```
+ipconfig /release
+ipconfig /renew
+```
+In case of static, either:
+- #### Convert IP to dynamic
+This can be a temporary solution sometimes as some devices may require static IP like for server for instance. Hence the next option is better.
+- #### Change the static IP
