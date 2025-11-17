@@ -37,3 +37,15 @@ Interface GigabitEthernet 0/0 - This may change based on portname
 
 no shutdown
 ```
+
+
+
+#### Accessing CLI Modes
+
+| Mode                 | Prompt                 | Access Method                      | Purpose                                                  |
+| -------------------- | ---------------------- | ---------------------------------- | -------------------------------------------------------- |
+| **User EXEC**        | `Router>`              | Default mode after boot            | Basic view-only commands (no changes)                    |
+| **Privileged EXEC**  | `Router#`              | `enable`                           | Advanced show/debug commands, entry to config mode       |
+| **Global Config**    | `Router(config)#`      | `configure terminal`               | Set global router parameters (hostname, passwords, etc.) |
+| **Line Config**      | `Router(config-line)#` | `line console 0` or `line vty 0 4` | Configure console or remote access lines                 |
+| **Interface Config** | `Router(config-if)#`   | `interface g0/0`                   | Configure a specific interface’s IP or status            |
