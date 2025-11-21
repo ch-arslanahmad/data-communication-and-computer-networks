@@ -62,10 +62,7 @@ On the other hand, performs error checking and reversing operations of what data
 
 ![OSI-Layers](https://tlubbers.gitbooks.io/data-communications/content/img/ch2-logicalconnections.png)
 
-Now learn:
-
-- TCP/IP Layers
-- OSI Layers
+[Now Learn: ( TCP/IP Layer — OSI Layers )](https://github.com/ch-arslanahmad/data-communication-and-computer-networks/blob/main/tcp-ip-vs-osi.md)
 
 ## Glossary
 
